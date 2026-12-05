@@ -21,7 +21,7 @@ PACKAGECONFIG[video] = "-DBUILD_VIDEO_SAMPLES=ON,-DBUILD_VIDEO_SAMPLES=OFF,"
 
 S = "${UNPACKDIR}/vpi4-samples/opt/nvidia/vpi4/samples"
 
-DEPENDS = "libnvvpi4 opencv"
+DEPENDS = "libnvvpi4 opencv4"
 
 RDEPENDS:${PN} += "tegra-libraries-pva"
 
