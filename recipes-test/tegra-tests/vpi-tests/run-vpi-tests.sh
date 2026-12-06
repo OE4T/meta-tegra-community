@@ -107,7 +107,7 @@ run_optflow_lk() {
         return $SKIPCODE
     fi
     echo "Running 12_optflow_lk - Backend is $1"
-    vpi_sample_12_optflow_lk "$1" "$SAMPLEASSETS/dashcam.mp4" 5 frame.png
+    vpi_sample_12_optflow_lk "$1" "$SAMPLEASSETS/dashcam.mp4" 5 frame.jpg
 }
 
 run_optflow_dense() {
