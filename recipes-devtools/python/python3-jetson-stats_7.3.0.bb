@@ -5,12 +5,11 @@ SECTION = "devel/python"
 LICENSE = "AGPL-3.0-only"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=8763b57f0092c337eb12c354870a324a"
 
-SRC_URI[sha256sum] = "90f74f817a2327d001fc0e9e2a348b78b048b718567a4236b3207a6b756f4d0f"
+SRC_URI[sha256sum] = "fe8453abcd65ef35bfdf393f111d06164f9b6a5a0a002ed3ce7b738ce356fe7f"
 
 SRC_URI += "\
             file://0001-setup.py-strip-host-service-install-for-OE-packaging.patch \
             file://0002-Remove-auto-installation-of-systemd-service.patch \
-            file://0003-Update-NVIDIA_JETPACK-with-new-versions.patch \
            "
 
 COMPATIBLE_MACHINE = "(tegra)"
