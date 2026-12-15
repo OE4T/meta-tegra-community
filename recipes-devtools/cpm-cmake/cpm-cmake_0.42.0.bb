@@ -9,8 +9,8 @@ SRC_URI = " \
 "
 SRCREV = "d9364ce284d92f4e18a96a7ca27e2c5deecf6700"
 
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 do_install() {
     install -d ${D}${datadir}/cpm
