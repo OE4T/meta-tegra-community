@@ -5,4 +5,4 @@ require yaml-cpp-080.inc
 # in ${PN}-staticdev; the main package is empty.
 EXTRA_OECMAKE += "-DYAML_BUILD_SHARED_LIBS=OFF"
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True

@@ -10,7 +10,7 @@ SRCREV = "bd14e6830a1474fed9d2d03f5c3b0683d818d540"
 inherit cmake
 
 # header-only C++ library, main package is empty
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 RDEPENDS:${PN}-dev = ""
 
 BBCLASSEXTEND = "native nativesdk"
