@@ -31,7 +31,7 @@ do_install() {
     sed -i '/Protobuf_INCLUDE_DIR/d' ${D}${ONNX_ORT_PREFIX}/lib/cmake/ONNX/ONNXConfig.cmake
 }
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 
 FILES:${PN}-dev += " \
     ${ONNX_ORT_PREFIX}/include \

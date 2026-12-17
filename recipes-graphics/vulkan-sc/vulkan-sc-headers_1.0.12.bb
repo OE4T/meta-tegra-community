@@ -11,8 +11,8 @@ REQUIRED_DISTRO_FEATURES = "vulkan"
 
 inherit features_check
 
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 do_install() {
     install -d ${D}${includedir}/VulkanSC/vulkan
@@ -23,4 +23,4 @@ do_install() {
 }
 
 FILES:${PN}-dev = "${includedir}/VulkanSC/ ${datadir}/vulkan-sc/registry/"
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True

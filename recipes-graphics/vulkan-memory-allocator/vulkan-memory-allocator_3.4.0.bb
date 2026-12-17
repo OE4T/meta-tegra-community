@@ -13,4 +13,4 @@ inherit cmake features_check
 # Header-only: everything (headers, the CMake package under
 # ${datadir}/cmake) lands in -dev by default, leaving the main
 # package empty.
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True

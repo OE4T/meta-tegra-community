@@ -9,13 +9,13 @@ SRC_URI = " \
 "
 SRCREV = "d9364ce284d92f4e18a96a7ca27e2c5deecf6700"
 
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 do_install() {
     install -d ${D}${datadir}/cpm
     install -m 0644 ${S}/cmake/CPM.cmake ${D}${datadir}/cpm/CPM_${PV}.cmake
 }
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 FILES:${PN}-dev += "${datadir}/cpm"

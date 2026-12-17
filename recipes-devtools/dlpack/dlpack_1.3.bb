@@ -13,4 +13,4 @@ inherit cmake
 
 EXTRA_OECMAKE = "-DBUILD_MOCK=OFF"
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True

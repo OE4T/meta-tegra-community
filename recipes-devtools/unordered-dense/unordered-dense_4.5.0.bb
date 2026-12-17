@@ -11,6 +11,6 @@ inherit cmake
 
 # Header-only INTERFACE library: the header and the CMake package both land in
 # ${PN}-dev, so the runtime package is legitimately empty.
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 
 BBCLASSEXTEND = "native nativesdk"

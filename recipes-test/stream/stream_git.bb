@@ -9,7 +9,7 @@ SRC_URI = "git://github.com/jeffhammond/STREAM.git;protocol=https;branch=master"
 SRCREV = "6703f7504a38a8da96b353cadafa64d3c2d7a2d3"
 
 # Upstream repo does not tag
-UPSTREAM_CHECK_COMMITS = "1"
+UPSTREAM_CHECK_COMMITS = True
 
 CFLAGS += "-O3 -fopenmp -DSTREAM_ARRAY_SIZE=10000000 -DNTIMES=20"
 
