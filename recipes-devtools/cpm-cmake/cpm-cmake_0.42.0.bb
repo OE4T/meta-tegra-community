@@ -17,5 +17,5 @@ do_install() {
     install -m 0644 ${S}/cmake/CPM.cmake ${D}${datadir}/cpm/CPM_${PV}.cmake
 }
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 FILES:${PN}-dev += "${datadir}/cpm"

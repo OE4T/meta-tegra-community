@@ -15,7 +15,7 @@ do_install() {
     cp -R --preserve=mode,links,timestamps ${S}/* ${D}/opt/nvidia/imgui
 }
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 
 FILES:${PN}-dev += "/opt/nvidia/imgui"
 RDEPENDS:${PN}-dev += "bash"

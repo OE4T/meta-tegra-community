@@ -14,7 +14,7 @@ do_install() {
     cp -R --preserve=mode,links,timestamps ${S}/* ${D}/opt/nvidia/rapids-cmake
 }
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 SYSROOT_DIRS:append = " /opt/nvidia/rapids-cmake"
 
 FILES:${PN}-dev += "/opt/nvidia/rapids-cmake"

@@ -23,4 +23,4 @@ do_install() {
 }
 
 FILES:${PN}-dev = "${includedir}/VulkanSC/ ${datadir}/vulkan-sc/registry/"
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True

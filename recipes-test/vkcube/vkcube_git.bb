@@ -11,7 +11,7 @@ SRC_URI = "git://github.com/krh/vkcube.git;protocol=https;branch=master"
 SRCREV = "ffd566971fac916fc90d33a442369d5717ceb2a9"
 
 # Upstream repo does not tag
-UPSTREAM_CHECK_COMMITS = "1"
+UPSTREAM_CHECK_COMMITS = True
 
 inherit meson pkgconfig features_check
 
