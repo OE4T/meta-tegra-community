@@ -3,13 +3,12 @@ LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://${COREBASE}/meta/COPYING.MIT;md5=3da9cfbcb788c80a0384361b4de20420"
 
 SRC_URI = "\
-	https://peach.themazzone.com/durian/trailer/sintel_trailer-1080p.mp4 \
+	https://download.blender.org/durian/trailer/sintel_trailer-1080p.mp4 \
 	file://sinteltest.sh.in \
 	file://capturetest.sh.in \
 	file://nvjpegtest.sh.in \
 	file://confvars.in \
 "
-# The above mirror is more reachable than download.blender.org
 SRC_URI[md5sum] = "bfd19c4e7ad04c72bfb327cf7e6b9576"
 SRC_URI[sha256sum] = "34bbd52a4b89fdf63c8ace50b268da26653a59508288100cd3c23de276db7931"
 
