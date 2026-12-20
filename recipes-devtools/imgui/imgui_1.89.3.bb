@@ -7,15 +7,15 @@ SRC_URI = "git://github.com/ocornut/imgui.git;protocol=https;nobranch=1;tag=v${P
 
 SRCREV = "458a1090314a965dd37b02c918d83077a0142ad5"
 
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 do_install() {
     install -d ${D}/opt/nvidia/imgui
     cp -R --preserve=mode,links,timestamps ${S}/* ${D}/opt/nvidia/imgui
 }
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 
 FILES:${PN}-dev += "/opt/nvidia/imgui"
 RDEPENDS:${PN}-dev += "bash"

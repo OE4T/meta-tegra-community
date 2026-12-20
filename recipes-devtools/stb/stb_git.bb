@@ -16,5 +16,5 @@ do_install() {
     done
 }
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
 FILES:${PN}-dev += "${includedir}/stb"

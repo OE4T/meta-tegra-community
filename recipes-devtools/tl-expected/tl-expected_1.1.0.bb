@@ -14,4 +14,4 @@ inherit cmake
 
 EXTRA_OECMAKE:append = " -DEXPECTED_BUILD_TESTS=OFF"
 
-ALLOW_EMPTY:${PN} = "1"
+ALLOW_EMPTY:${PN} = True
