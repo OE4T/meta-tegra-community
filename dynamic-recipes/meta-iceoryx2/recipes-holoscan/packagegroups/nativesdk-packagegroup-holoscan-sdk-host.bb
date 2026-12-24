@@ -7,7 +7,7 @@ PACKAGE_ARCH = "${TUNE_PKGARCH}"
 inherit packagegroup
 inherit_defer nativesdk
 
-PACKAGEGROUP_DISABLE_COMPLEMENTARY = "1"
+PACKAGEGROUP_DISABLE_COMPLEMENTARY = True
 
 RDEPENDS:${PN} = " \
     nativesdk-packagegroup-cuda-sdk-host \
