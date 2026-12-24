@@ -23,13 +23,13 @@ COMPATIBLE_MACHINE = "(cuda)"
 inherit cmake cuda python3-dir python3targetconfig ptest
 
 DEPENDS += "cuda-nvtx cuda-culibos python3-pybind11 dlpack"
-DEPENDS += "${@bb.utils.contains('PTEST_ENABLED', '1', 'googletest openssl zlib', '', d)}"
+DEPENDS += "${@'googletest openssl zlib' if bb.utils.to_boolean(d.getVar('PTEST_ENABLED')) else ''}"
 
 EXTRA_OECMAKE += " \
     -DCMAKE_BUILD_TYPE=Release \
     -DBUILD_LIB=ON \
     -DBUILD_TESTS=OFF \
-    -DBUILD_TESTS_CPP=${@bb.utils.contains('PTEST_ENABLED', '1', 'ON', 'OFF', d)} \
+    -DBUILD_TESTS_CPP=${@'ON' if bb.utils.to_boolean(d.getVar('PTEST_ENABLED')) else 'OFF'} \
     -DOPENSSL_USE_STATIC_LIBS=OFF \
     -DBUILD_PYTHON=ON \
     -DPYTHON_VERSIONS=${PYTHON_BASEVERSION} \
@@ -50,7 +50,7 @@ do_install:append() {
     rm -rf ${D}${prefix}/doc ${D}${prefix}/etc
 
     # No -ptest package to carry the suites, and they do not belong in ${bindir}.
-    if [ "${PTEST_ENABLED}" != "1" ]; then
+    if ${@'true' if bb.utils.to_boolean(d.getVar('PTEST_ENABLED')) else 'false'}; then
         for suite in ${CVCUDA_TEST_SUITES}; do
             rm -f ${D}${bindir}/$suite
         done
